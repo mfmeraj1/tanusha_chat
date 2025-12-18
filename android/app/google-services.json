@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "272557236054",
+    "project_id": "tanusha-chat",
+    "storage_bucket": "tanusha-chat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:272557236054:android:fab7ee103dc3d02e8580f7",
+        "android_client_info": {
+          "package_name": "com.meraj.tanusha"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUbsJCHYfvPuO0lf-YQ5McGIcdAnTcobI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
